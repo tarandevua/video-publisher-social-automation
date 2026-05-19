@@ -1,0 +1,60 @@
+version: "3.9"
+
+services:
+  publisher:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: video_publisher
+    env_file: .env
+    volumes:
+      # Persist JSON database and logs outside the container
+      - ./storage:/app/storage
+      # Mount token files so OAuth tokens survive container restarts
+      - ./storage/youtube_token.json:/app/storage/youtube_token.json
+      - ./storage/tiktok_token.json:/app/storage/tiktok_token.json
+    restart: "no"    # Don't restart — this is a one-shot cron task
+
+  # Cron scheduler container (alternative to host cron)
+  cron:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: video_publisher_cron
+    env_file: .env
+    volumes:
+      - ./storage:/app/storage
+    # Override CMD to run cron daemon
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        # Install supercronic (lightweight cron for containers)
+        wget -q https://github.com/aptible/supercronic/releases/latest/download/supercronic-linux-amd64 \
+          -O /usr/local/bin/supercronic && chmod +x /usr/local/bin/supercronic
+        echo "0 10 * * * php /app/cron.php" > /tmp/crontab
+        supercronic /tmp/crontab
+    restart: unless-stopped
+
+  # One-off: validate credentials
+  validate:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: video_publisher_validate
+    env_file: .env
+    volumes:
+      - ./storage:/app/storage
+    command: ["php", "cron.php", "--validate"]
+    profiles: ["tools"]
+
+  # One-off: dry run
+  dry-run:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: video_publisher_dryrun
+    env_file: .env
+    volumes:
+      - ./storage:/app/storage
+    command: ["php", "cron.php", "--dry-run"]
+    profiles: ["tools"]

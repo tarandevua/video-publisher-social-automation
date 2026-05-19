@@ -1,0 +1,206 @@
+[
+    {
+        "id": 1,
+        "date": "2026-05-18",
+        "video_url": "https://cdn.example.com/videos/morning-motivation.mp4",
+        "caption": "Morning motivation 🔥 Start your day with purpose and watch everything change.",
+        "hashtags": [
+            "#motivation",
+            "#mindset",
+            "#morningroutine",
+            "#success",
+            "#grind"
+        ],
+        "platforms": [
+            "instagram",
+            "youtube",
+            "tiktok"
+        ],
+        "posted": {
+            "instagram": true,
+            "youtube": true,
+            "tiktok": true
+        },
+        "errors": {
+            "instagram": [
+                {
+                    "time": "2026-05-18T17:44:04-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:52:51-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:53:22-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:56:40-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:57:55-06:00",
+                    "message": "Interface \"App\\Platforms\\PlatformInterface\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:58:07-06:00",
+                    "message": "Interface \"App\\Platforms\\PlatformInterface\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:59:23-06:00",
+                    "message": "Interface \"App\\Platforms\\PlatformInterface\" not found"
+                }
+            ],
+            "youtube": [
+                {
+                    "time": "2026-05-18T17:44:04-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:52:51-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:53:22-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:56:40-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:57:55-06:00",
+                    "message": "Interface \"App\\Platforms\\PlatformInterface\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:58:07-06:00",
+                    "message": "Interface \"App\\Platforms\\PlatformInterface\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:59:23-06:00",
+                    "message": "Interface \"App\\Platforms\\PlatformInterface\" not found"
+                }
+            ],
+            "tiktok": [
+                {
+                    "time": "2026-05-18T17:44:04-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:52:51-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:53:22-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:56:40-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:57:55-06:00",
+                    "message": "Interface \"App\\Platforms\\PlatformInterface\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:58:07-06:00",
+                    "message": "Interface \"App\\Platforms\\PlatformInterface\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:59:23-06:00",
+                    "message": "Interface \"App\\Platforms\\PlatformInterface\" not found"
+                }
+            ]
+        },
+        "post_ids": {
+            "instagram": "dry_run_instagram_1",
+            "youtube": "dry_run_youtube_1",
+            "tiktok": "dry_run_tiktok_1"
+        },
+        "posted_at": {
+            "instagram": "2026-05-18T18:00:35-06:00",
+            "youtube": "2026-05-18T18:00:35-06:00",
+            "tiktok": "2026-05-18T18:00:35-06:00"
+        }
+    },
+    {
+        "id": 2,
+        "date": "2026-05-19",
+        "video_url": "https://cdn.example.com/videos/breathing-exercise.mp4",
+        "caption": "3-minute breathwork to reset your nervous system 🌬️ Try this whenever you feel overwhelmed.",
+        "hashtags": [
+            "#breathwork",
+            "#wellness",
+            "#mentalhealth",
+            "#anxiety",
+            "#healing"
+        ],
+        "platforms": [
+            "instagram",
+            "tiktok"
+        ],
+        "posted": {
+            "instagram": false,
+            "tiktok": false
+        }
+    },
+    {
+        "id": 3,
+        "date": "2026-05-18",
+        "video_url": "https://cdn.example.com/videos/coding-tip.mp4",
+        "caption": "PHP 8.2 tip that will save you hours of debugging 💡",
+        "hashtags": [
+            "#php",
+            "#webdev",
+            "#programming",
+            "#coding",
+            "#developer"
+        ],
+        "platforms": [
+            "youtube"
+        ],
+        "posted": {
+            "youtube": true
+        },
+        "thumbnail_url": "https://cdn.example.com/thumbs/coding-tip-thumb.jpg",
+        "errors": {
+            "youtube": [
+                {
+                    "time": "2026-05-18T17:44:04-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:52:51-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:53:22-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:56:40-06:00",
+                    "message": "Class \"App\\Platforms\\PlatformFactory\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:57:55-06:00",
+                    "message": "Interface \"App\\Platforms\\PlatformInterface\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:58:07-06:00",
+                    "message": "Interface \"App\\Platforms\\PlatformInterface\" not found"
+                },
+                {
+                    "time": "2026-05-18T17:59:23-06:00",
+                    "message": "Interface \"App\\Platforms\\PlatformInterface\" not found"
+                }
+            ]
+        },
+        "post_ids": {
+            "youtube": "dry_run_youtube_3"
+        },
+        "posted_at": {
+            "youtube": "2026-05-18T18:04:37-06:00"
+        }
+    }
+]

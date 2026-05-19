@@ -1,0 +1,29 @@
+# Environment secrets — NEVER commit
+.env
+
+# OAuth tokens — contain sensitive credentials
+storage/youtube_token.json
+storage/tiktok_token.json
+storage/publisher.lock
+
+docs/
+
+# Logs
+storage/logs/
+
+# Temp upload files
+/tmp/yt_upload_*
+/tmp/tt_upload_*
+
+# Composer
+/vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
